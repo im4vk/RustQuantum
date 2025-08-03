@@ -1,0 +1,1 @@
+use quantum_computing_demo::algorithms::shor::factorize_shor; use quantum_computing_demo::math::is_perfect_power; fn main() { println!("Perfect power check for 16: {:?}", is_perfect_power(16)); let result = factorize_shor(16); println!("Shor result: {:?}", result); }

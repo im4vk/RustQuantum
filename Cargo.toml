@@ -1,0 +1,35 @@
+[package]
+name = "quantum_computing_demo"
+version = "0.1.0"
+edition = "2021"
+authors = ["Quantum Demo"]
+description = "Comprehensive implementation of Shor's and Grover's algorithms from scratch"
+
+[dependencies]
+num-complex = "0.4"
+num-traits = "0.2"
+rand = "0.8"
+rayon = "1.7"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "algorithm_benchmarks"
+harness = false
+
+[lib]
+name = "quantum_computing_demo"
+path = "src/lib.rs"
+
+[[bin]]
+name = "shor_demo"
+path = "src/bin/shor_demo.rs"
+
+[[bin]]
+name = "grover_demo"
+path = "src/bin/grover_demo.rs"
+
+[[bin]]
+name = "comprehensive_demo"
+path = "src/bin/comprehensive_demo.rs"
